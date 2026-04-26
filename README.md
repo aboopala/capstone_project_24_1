@@ -85,5 +85,5 @@ We recommend looking into the following areas for improving predictive performan
 
 ##### Contact and Further Information
 
-Avanthi Boopalan - avanthiboopalan@gmail.com
+Avanthi Boopalan - [LinkedIn Profile](https://www.linkedin.com/in/avanthib/)
 
